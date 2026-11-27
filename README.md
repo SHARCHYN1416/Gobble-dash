@@ -1,10 +1,8 @@
-# gobble-dash
+# Gobble-dash
 
 [![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
-[![rank](https://make.fun/badge/turkey-run-game-01/YOUR_GITHUB_USERNAME/gobble-dash/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
-[![reward](https://make.fun/badge/turkey-run-game-01/YOUR_GITHUB_USERNAME/gobble-dash/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
-
-> **Before pushing to GitHub:** Replace `YOUR_GITHUB_USERNAME` (and `gobble-dash` if your repository name differs) in the `rank.svg` and `reward.svg` badge URLs above with your GitHub username and repository name.
+[![rank](https://make.fun/badge/turkey-run-game-01/SHARCHYN1416/Gobble-dash/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/SHARCHYN1416/Gobble-dash/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 Play as Barnaby the turkey in **Gobble Dash**, an original Thanksgiving action-stealth escape game! Outrun Farmer Grumble across the Golden Farmyard, Twilight Pantry, and Midnight Kitchen to reach the Moonlit Woods Sanctuary (`1,200m`), or test your stamina in Endless Rush mode.
 
