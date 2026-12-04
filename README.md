@@ -1,9 +1,8 @@
 # Gobble-dash
 
-[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
-[![rank](https://make.fun/badge/turkey-run-game-01/SHARCHYN1416/Gobble-dash/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
-[![reward](https://make.fun/badge/turkey-run-game-01/SHARCHYN1416/Gobble-dash/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
-
+[![turkey-run-game-01]
+[![rank](https://make.fun/badge/turkey-run-game-01/SHARCHYN1416/Gobble-dash/rank.svg)]
+[![reward](https://make.fun/badge/turkey-run-game-01/SHARCHYN1416/Gobble-dash/reward.svg)]
 Play as Barnaby the turkey in **Gobble Dash**, an original Thanksgiving action-stealth escape game! Outrun Farmer Grumble across the Golden Farmyard, Twilight Pantry, and Midnight Kitchen to reach the Moonlit Woods Sanctuary (`1,200m`), or test your stamina in Endless Rush mode.
 
 ![Gobble Dash Title Screen](screenshots/1-title.jpg)
@@ -39,8 +38,7 @@ Then open **http://127.0.0.1:8080** in your browser.
 ### Build the Submission Dossier
 
 ```sh
-mkdir out
-MAKEFUN_OUTPUT_DIR=out node main.ts
+
 ```
 
 ## Project Structure
